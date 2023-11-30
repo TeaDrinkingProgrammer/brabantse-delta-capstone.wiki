@@ -5,6 +5,7 @@ Uitleg
 
 ### Visualisatie van de Vullingsgraad van de rioleringsdeelgebied Rucphen
 Hier zie je een HTML pagina waarin je per timestamp  kan uitlezen
+
 ![image](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/assets/43269719/755e6b0c-6c5f-4119-a56d-37f1af1eedff)
 
 # Debiet Rucphen
@@ -13,6 +14,8 @@ Uitleg
 [Debiet data](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/tree/54450cdb808667664d81db72b253c5131ce2d231/data/debiet_rucphen_parquet)
 
 # Waterhoogte Rucphen
+Wat tussen haakjes staat zijn voorbeeld waardes
+
 ### Metadata
 * Station site (Gagelrijzen)
 * Station name (Niveau Riool)
