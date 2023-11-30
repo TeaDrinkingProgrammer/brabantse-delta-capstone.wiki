@@ -1,12 +1,12 @@
 ## Bergingspercentage Rucphen
 Uitleg
 
-[Bergingspercentage](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/tree/54450cdb808667664d81db72b253c5131ce2d231/data/bergingspercentage_rucphen_parquet)
+[Bergingspercentage data](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/tree/54450cdb808667664d81db72b253c5131ce2d231/data/bergingspercentage_rucphen_parquet)
 
 ## Debiet Rucphen
 Uitleg
 
-[Debiet](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/tree/54450cdb808667664d81db72b253c5131ce2d231/data/debiet_rucphen_parquet)
+[Debiet data](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/tree/54450cdb808667664d81db72b253c5131ce2d231/data/debiet_rucphen_parquet)
 
 ## Waterhoogte Rucphen
 ### Metadata
@@ -31,10 +31,19 @@ Uitleg
 * Value (4.97)
 * Quality (254 (Afwezig))
 
-[Waterhoogte](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/tree/54450cdb808667664d81db72b253c5131ce2d231/data/waterhoogte_rucphen_parquet)
+[Waterhoogte data](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/tree/54450cdb808667664d81db72b253c5131ce2d231/data/waterhoogte_rucphen_parquet)
 
+### Overzicht Riolering St. Willebrord en Sprundel met gebiedskenmerken
+Blauwe pijltjes, betekent pompen naar
 
+[Link to PDF](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/blob/54450cdb808667664d81db72b253c5131ce2d231/data/waterhoogte_rucphen/Bijlage_1_Overzicht_rioolstelsel_Rucphen.pdf)
 
+![image](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/assets/43269719/373d4291-30b9-4f68-9eb2-8ad4a98dfdeb)
+
+Shape bestand wordt over vierkante km gebieden gezet.
+[Link to Shape bestand](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/blob/54450cdb808667664d81db72b253c5131ce2d231/data/waterhoogte_rucphen/Shape%20met%20locaties.png)
+
+![image](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/assets/43269719/0f1d1a48-d35c-47cd-9d27-63e99c1649c8)
 
 ## Visualisatie van de data
 Hier zie je een HTML pagina waarin je per timestamp de Vullingsgraad van de rioleringsdeelgebied Ruchpen kan uitlezen
