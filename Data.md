@@ -1,14 +1,18 @@
-## Bergingspercentage Rucphen
+# Bergingspercentage Rucphen
 Uitleg
 
 [Bergingspercentage data](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/tree/54450cdb808667664d81db72b253c5131ce2d231/data/bergingspercentage_rucphen_parquet)
 
-## Debiet Rucphen
+### Visualisatie van de Vullingsgraad van de rioleringsdeelgebied Rucphen
+Hier zie je een HTML pagina waarin je per timestamp  kan uitlezen
+![image](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/assets/43269719/755e6b0c-6c5f-4119-a56d-37f1af1eedff)
+
+# Debiet Rucphen
 Uitleg
 
 [Debiet data](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/tree/54450cdb808667664d81db72b253c5131ce2d231/data/debiet_rucphen_parquet)
 
-## Waterhoogte Rucphen
+# Waterhoogte Rucphen
 ### Metadata
 * Station site (Gagelrijzen)
 * Station name (Niveau Riool)
@@ -40,11 +44,9 @@ Blauwe pijltjes, betekent pompen naar
 
 ![image](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/assets/43269719/373d4291-30b9-4f68-9eb2-8ad4a98dfdeb)
 
+### Shape bestand
 Shape bestand wordt over vierkante km gebieden gezet.
+
 [Link to Shape bestand](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/blob/54450cdb808667664d81db72b253c5131ce2d231/data/waterhoogte_rucphen/Shape%20met%20locaties.png)
 
 ![image](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/assets/43269719/0f1d1a48-d35c-47cd-9d27-63e99c1649c8)
-
-## Visualisatie van de data
-Hier zie je een HTML pagina waarin je per timestamp de Vullingsgraad van de rioleringsdeelgebied Ruchpen kan uitlezen
-![image](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/assets/43269719/755e6b0c-6c5f-4119-a56d-37f1af1eedff)
