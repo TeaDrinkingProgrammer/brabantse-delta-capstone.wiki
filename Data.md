@@ -53,3 +53,8 @@ Shape bestand wordt over vierkante km gebieden gezet.
 [Link to Shape bestand](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/blob/54450cdb808667664d81db72b253c5131ce2d231/data/waterhoogte_rucphen/Shape%20met%20locaties.png)
 
 ![image](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/assets/43269719/0f1d1a48-d35c-47cd-9d27-63e99c1649c8)
+
+
+# Neerslag 2023
+We hebben de weerslag data gekregen van 2023. Deze is per 5 minuten 
+
