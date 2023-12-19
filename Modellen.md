@@ -36,3 +36,6 @@ Experimenten om dit te mitigeren werkten niet:
 
 # Transformers
 We hebben kort naar transformers gekeken als optie. Transformers voor time-series problemen is een erg nieuwe toepassing en daarom is er nog geen gemakkelijke oplossing. Hierdoor moet er een custom model gemaakt worden. Hiernaast gaan de voorbeelden die er wel zijn uit van een 'glazen bol' voorspelling, dus zonder exogene data.
+
+# Xgboost
+Er is gekeken naar de vatbaarheid van XGboost op het probleem. Er zijn vele parameters geprobeert over twee jaar van input. Xgboost leert met deze hulp vrijwel niet en is daarom vrij snel afgeschreven. Dit komt waarschijnlijk omdat boosted decision trees [erg slecht tegen outliers kunnen](https://datascience.stackexchange.com/a/90524) en onze data bestaat uit vrijwel alleen outliers.
