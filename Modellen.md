@@ -1,6 +1,12 @@
 # Het probleem
 Het probleem lijkt op het eerste oog vrij simpel: voorspel het toekomstige niveau in het riool. Dit lijkt op het oog een klassiek time-series probleem. We hebben beschikken echter over weersdata in de toekomst die de hoofdmoot moet zijn in de voorspelling. Een klassiek time-seriesprobleem heeft zulke data niet in haar beschikking.
 
+# Feature engineering
+Uit het experimenteren blijkt een aantal dingen:
+- Features die te maken hebben met tijd hebben weinig invloed
+- De features die de meeste invloed hebben zijn de vorige percentages, niet de neerslag
+- Voorspellen door middel van de percentage delta werkt slecht
+
 # Arima (Arima/Sarima/Sarimax/Auto-arima)
 We gingen op zoek naar een model wat toekomstige data mee kon nemen in haar voorspelling. Arima is een zo'n model. Arima is gemaakt voor het voorspellen van trends, vooral herhalende patronen. Ons probleem past hier niet goed in, aangezien het percentage van het riool geen herhalend patroon is, maar een hele lange tijd niets en dan een grote piek als reactie op neerslag. Het bleek dan ook dat Arima vrijwel niet reageert op de features.
 
@@ -38,4 +44,7 @@ Experimenten om dit te mitigeren werkten niet:
 We hebben kort naar transformers gekeken als optie. Transformers voor time-series problemen is een erg nieuwe toepassing en daarom is er nog geen gemakkelijke oplossing. Hierdoor moet er een custom model gemaakt worden. Hiernaast gaan de voorbeelden die er wel zijn uit van een 'glazen bol' voorspelling, dus zonder exogene data.
 
 # Xgboost
-Er is gekeken naar de vatbaarheid van XGboost op het probleem. Er zijn vele parameters geprobeert over twee jaar van input. Xgboost leert met deze hulp vrijwel niet en is daarom vrij snel afgeschreven. Dit komt waarschijnlijk omdat boosted decision trees [erg slecht tegen outliers kunnen](https://datascience.stackexchange.com/a/90524) en onze data bestaat uit vrijwel alleen outliers.
+Er is gekeken naar de vatbaarheid van XGboost op het probleem. Er zijn vele parameters geprobeert over twee jaar van input. Xgboost leert met deze hulp vrijwel niet en is daarom vrij snel afgeschreven. Dit komt waarschijnlijk omdat gradient boosted decision trees [erg slecht tegen outliers kunnen](https://datascience.stackexchange.com/a/90524) en onze data bestaat uit vrijwel alleen outliers.
+
+## Adaboost
+Adaboost is ook een gradient boosting algoritme. Deze leert ook zo goed als niet. Dit bevestigd opnieuw dat gradient boosting ensembles niet goed werken voor dit probleem.
