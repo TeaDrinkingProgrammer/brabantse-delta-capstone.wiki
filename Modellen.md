@@ -48,3 +48,13 @@ Er is gekeken naar de vatbaarheid van XGboost op het probleem. Er zijn vele para
 
 ## Adaboost
 Adaboost is ook een gradient boosting algoritme. Deze leert ook zo goed als niet. Dit bevestigd opnieuw dat gradient boosting ensembles niet goed werken voor dit probleem.
+
+# Neuraal netwerk
+Neurale netwerken werken redelijk, maar niet goed genoeg om te concureren met de lineaire of de random forest modellen.
+
+Mean Squared Error: 616.2660455702141
+Mean Absolute Error: 10.431114488130403
+r2: 0.0433092640983217
+
+![image](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/assets/20358521/d4902c28-837e-464e-a81b-5433b4f84feb)
+
