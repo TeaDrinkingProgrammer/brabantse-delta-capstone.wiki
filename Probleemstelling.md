@@ -1,6 +1,6 @@
 ![image](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/assets/20358521/1c830a4b-055f-4101-b61d-5d720d73f34e)
 # Probleemcontext
-Het Waterschap verpompt rioolwater vanuit de gemeenten naar de zuiveringen. Hiervoor worden pompgemalen gebruikt, dit rioolwater loopt via stelsels naar een pompkelder van waaruit dit rioolwater wordt verpompt naar de zuivering. Op dit moment wordt alleen een deel van deze kelder gebruikt als berging. In de toekomst zouden we ook graag een deel van het stelsel als berging kunnen gebruiken zodat we slimmer kunnen sturen. Dit slimmer sturen heeft verschillende doelen:
+Het Waterschap verpompt rioolwater vanuit de gemeenten naar de zuiveringen. Hiervoor worden pompgemalen gebruikt, dit rioolwater loopt via stelsels naar een pompkelder van waaruit dit rioolwater wordt verpompt naar de zuivering. Het waterschap wilt meer inzicht in hoe de gemalen zich vullen, om het riool slimmer te kunnen sturen. Dit slimmer sturen heeft verschillende doelen:
 1. De toestroom naar de zuivering meer constant maken (beter voor de zuivering).
 2. Efficiënter kunnen pompen.
 3. Indien mogelijk niet pompen tijdens piekgebruik energienetwerk.
