@@ -34,3 +34,7 @@ t/m percentage_previous_23
 Een belangrijke variabele in het success van het model was het vinden van de beste input aan lagfeatures. Het testen van deze lagfeatures is geautomatiseerd de "linear regression" notebook. Experimenten waren vooral in het vinden van de ideale hoeveelheid voorgaande percentages om mee te geven. Te veel en het trainen duurt lang en kan slechter gaan overfitten, te weinig en het model leert niet. Een ander experiment was het vinden van een ideale cummulatie van regendata. 
 
 De eindconclusie van deze experimenten is dat voor het gebied Rucphen 11 de ideale parameters 23 voorgaande percentages en een opsomming van de laatste 24 tijdspunten is (23 x 5 min = 1u55m), zoals te zien is in de bovenstaande beschrijving.
+
+# Overige bevindingen op het gebied van data preperation
+Tegen de intuitie in leert een model beter als de train en testdata geshuffled wordt. Dit kan komen doordat de data pas geshuffled wordt na de data prepertation (dus met lag features) en de voorspelling alleen afhankelijk is van één rij.
+
