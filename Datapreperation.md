@@ -1,3 +1,20 @@
+# ETL
+De dataverwerking heeft twee stappen:
+1. De WIWB neerslagsdata (neerslag_ai) wordt opgehaalt. In de Pythoncode worden coordinaten ingevoerd voor een gemaal. De Pythoncode zoekt op in welke polygon dit gemaal ligt. Vervolgens wordt de data voor deze polygon uit de bestanden gehaald. Alleen de beste data komt in het uiteindelijke bestand, dus eerst datakwaliteit 'final_reanalysis', daarna 'early_reanalysis' etc. Try_map exporteerd deze data naar polygon_x.parquet, waar x staat voor het nummer van de polygon.
+
+2. Het 'etl' script pakt alle CSV-bestanden met debieten en percentages en zet deze om naar 2 parquet bestanden. Een is de data, de andere is de metadata die in de eerste 15 regels staat. Het laatste bestand heeft dezelfde naam met een metadata.parquet extentie i.p.v een .parquet extentie. Sommige bestanden moeten voor het gebruik van het script nog met de hand schoongemaakt worden. Zie hiervoor de README.md in de data-map.
+
+2. data-cleaning.ipynb haalt de percentagedata van een gebied op, rucphen_11, en maakt deze schoon. Vervolgens wordt deze data samengevoegd tot een volgende structuur:
+
+| timestamp            | precipitation |
+|----------------------|---------------|
+| 0                    | 2019-01-01 00:00:00 | 0.0           |
+| 1                    | 2019-01-01 00:05:00 | 5.0           |
+| 2                    | 2019-01-01 00:10:00 | 1.0           |
+
+Deze wordt opgeslagen als rucphen_precipitation.parquet.
+Alle andere code die te maken hebben met het trainen van modellen gebruiken dit bestand als bron.
+
 # Lagfeatures
 In het hoofdstuk "modellen" is kort iets genoemd over de inputdata.
 
