@@ -57,8 +57,3 @@ Shape bestand wordt over vierkante km gebieden gezet.
 
 # Neerslag 2023
 We hebben de weerslag data gekregen van 2023. Deze is per 5 minuten 
-
-## Gaten in de data
-Er zijn gaten gevonden in de ontvangen weerdata. De precieze data zijn te vinden in [dit bestand](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/files/13902503/wiwb_missing_data.xlsx)). De gaten zijn vooral gaten van 5 minuten, maar soms ook van 10 minuten of zelfs een hele dag. Een visuele weergave van de missende data is hieronder te zien:
-
-![missing_data](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/assets/20358521/03546563-486e-424e-bf6c-cc87b819cbb2)
