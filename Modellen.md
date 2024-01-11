@@ -3,7 +3,7 @@ Het probleem lijkt op het eerste oog vrij simpel: voorspel het toekomstige nivea
 
 In het begin keken we naar het probleem als een time-series probleem. Later zijn we het meer gaan beschouwen als een normaal ML probleem met andere datapunten. Uiteindelijk zijn we geeindigt met een dataset zoals hieronder en hebben we meerdere ML algoritmen geprobeert, zoals varianten van een lineaire regressie en random forests.
 
-De inputdata ziet er dan ongeveer zo uit.
+De traindata ziet er dan ongeveer zo uit.
 ```
 day                                 dag vd maand: 0 tm 29-31
 month                               maandnummer: 1 tm 12
