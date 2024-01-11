@@ -84,3 +84,4 @@ r2: 0.0433092640983217
 ![image](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/assets/20358521/d4902c28-837e-464e-a81b-5433b4f84feb)
 
 # Veelbelovende modellen
+
