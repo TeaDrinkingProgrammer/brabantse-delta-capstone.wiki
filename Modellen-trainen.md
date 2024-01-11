@@ -1,3 +1,5 @@
+In dit hoofdstuk worden de methoden van het optimaliseren in grote lijnen behandelt. De optimaliseringscode met comments is te vinden in 'linear_regression'
+
 # Optuna
 Bij het trainen van en het experimenteren met modellen is veel gebruik gemaakt van Optuna. Optuna is een hyperparameteroptimalisatieframework dat is ontworpen om machine learning-modellen te verbeteren door automatisch de beste set hyperparameters te ontdekken. Optuna doet dit door heuristieken te gebruiken, waardoor het een stuk sneller is dan alle mogelijke combinaties af te gaan (een grid-search). Het kan hiernaast heel makkelijk geoptimaliseerd worden. Hieronder een voorbeeld met Optuna voor een random forest:
 
