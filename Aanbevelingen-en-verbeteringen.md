@@ -1,12 +1,14 @@
 Door het process door te gaan van het maken van een model, zijn we tegen een aantal gaten in de data aangelopen. Deze zouden meegenomen kunnen worden om de infrastructuur van Brabantse Delta nog beter in te richten voor Machine Learning en AI.
 
 # Data
-De data die wij hebben ontvangen is in het algemeen goed, maar er zitten nog wel verbeterpunten
+De data die wij hebben ontvangen is in het algemeen goed, maar er zitten nog wel verbeterpunten.
 
 ## Wiwb
 In de data van de Wiwb zitten gaten.De precieze data zijn te vinden in [dit bestand](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/files/13902503/wiwb_missing_data.xlsx)). De gaten zijn vooral gaten van 5 minuten, maar soms ook van 10 minuten of zelfs een hele dag. De code die gebruikt is om dit te onderzoeken is te vinden in missing_data.ipynb. Een visuele weergave van de missende data is hieronder te zien:
 
 ![missing_data](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/assets/20358521/03546563-486e-424e-bf6c-cc87b819cbb2)
+
+We hadden door een eigen fout in dataverwerking zelf nog meer gaten in de data gegenereert. Nadat we deze hadden weg weten te halen was er een merkbare verbetering in het model. Het verhelpen van de gaten in de WIWB-data kan dus ook helpen.
 
 ## Percentagedata
 De percentagedata is aangeleverd in de vorm van CSVs. We weten niet of dit ook de bronvorm is, maar in de aangeleverde bestanden zijn wat inconsistenties. Voorbeelden zijn het door elkaar gebruiken van ',' en ';' als scheidingstekens, het meeleveren van de metadata als header voor het bestand zodat het niet direct door pandas ingelezen kan worden. De meeste van dit soort problemen zijn niet onoverkombaar en de meesten hebben we met wat lichte datacleaning op kunnen lossen. De toegepaste stappen zijn te vinden in het hoofdstuk "datapreperation". Een gemakkelijke stap is om de data in te voeren als Parquet bestand, net als de Wiwb-data.
@@ -24,4 +26,4 @@ In het begin van dit project werd gedacht dat er specifiek time-series modellen 
 Er zijn wel ontwikkelingen in de AI-wereld die interessant kunnen blijken, zoals transformators. De ontwikkelingen in transformers op het gebied van tabulaire data zijn echter nog vrij nieuw en transformatoren kosten ordes van grootte meer tijd en geld en brengen hoogstwaarschijnlijk voor nu niet veel voordelen voor de meerderheid van de toepassingen bij Brabantse Delta. De domeinen waar transformatoren op het moment erg interessant zijn is in het gebied van taal, audio en de raakvlakken tussen die twee (denk aan ChatGPT).
 
 # Overige voorstellen
-- De datakwaliteit kan mogelijk verhoogt worden door storingen bij te houden en dit mee te nemen in hete datapreperation proces.
+- De datakwaliteit kan mogelijk verhoogt worden door storingen bij te houden en dit mee te nemen in de datapreperation proces.
