@@ -48,5 +48,7 @@ print(f"Beste Nauwkeurigheid: {best_accuracy}")
 ```
 In de code bestaat uit een paar onderdelen: de objective functie en de study. De objective functie is waar het model getraint wordt met een set gekozen hyperparameters. Dit gebeurt door middel van de `trail.suggest` code. De functie wordt aan optuna meegegeven, er wordt verteld wat het doel is (maximaliseer het getal wat terugggeven wordt door de functie, dus de accuraatheid) en er optuna bepaald in 100 experimenten (trails) wat de beste parameters zijn.
 
+Een belangrijke kanttekening is dat, ondanks dat we Optuna hebben gebruikt, het probleem simpel genoeg is dat het niet erg veel toevoegt tegenover bijvoorbeeld een for-loop. Optuna is niet intensief gebruikt voor hyperparametertuning maar wel voor het vinden van de beste features.
+
 # TPOT
 **TODO**, werkte niet
