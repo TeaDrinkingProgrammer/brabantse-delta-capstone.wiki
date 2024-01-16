@@ -5,4 +5,4 @@ In deze wiki staat informatie over ons process van het maken van een ML-model vo
 - Datapreperation
 - Modellen
 
-"Aanbevelingen en verbeteringen" en "modellen trainen zijn losse hoofdstukken".
+"Aanbevelingen en verbeteringen" en "modellen trainen" zijn losse hoofdstukken.
