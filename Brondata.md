@@ -1,5 +1,4 @@
 # Bergingspercentage Rucphen
-Uitleg
 
 [Bergingspercentage data](https://github.com/TeaDrinkingProgrammer/brabant-water-capstone/tree/54450cdb808667664d81db72b253c5131ce2d231/data/bergingspercentage_rucphen_parquet)
 
