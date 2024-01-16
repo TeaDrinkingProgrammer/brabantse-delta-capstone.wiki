@@ -2,7 +2,6 @@ In deze wiki staat informatie over ons process van het maken van een ML-model vo
 - Probleemstelling
 - Brondata
 - Setup en architectuur
-- ETL
 - Datapreperation
 - Modellen
 
