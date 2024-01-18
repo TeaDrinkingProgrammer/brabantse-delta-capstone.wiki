@@ -1,1 +1,1 @@
-In deze wiki staat informatie over ons process van het maken van een ML-model voor Brabantse Delta. Alle hoofdstukken behalve "Aanbevelingen en verbeteringen" en "modellen trainen" worden het best in volgorde te lezen.
+In deze wiki staat informatie over ons process van het maken van een ML-model voor Brabantse Delta. Alle hoofdstukken behalve "Aanbevelingen en verbeteringen" en "Modellen trainen" worden het best in volgorde te lezen.
